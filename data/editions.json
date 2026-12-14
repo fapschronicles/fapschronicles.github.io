@@ -1,32 +1,5 @@
 [
   {
-    "id": "ed-mxngr9y6",
-    "volume": "VOL. LIX",
-    "title": "December Week 3",
-    "date": "DECEMBER 14, 2026",
-    "category": "issues",
-    "categoryLabel": "ISSUE",
-    "status": "published",
-    "readTime": "3 min read",
-    "featured": false,
-    "subtitle": "Explore the latest digital edition of The FAPS Chronicles! From exciting school events and creative writing to fascinating facts, science discoveries, sports updates and fun surprises, there's something for everyone. Click through and discover what's inside!",
-    "articles": [
-      {
-        "id": "art-ed-mxngr9y6",
-        "category": "ISSUE",
-        "title": "December Week 3",
-        "author": "By Editorial Staff",
-        "date": "DECEMBER 14, 2026",
-        "image": "",
-        "excerpt": "Explore the latest digital edition of The FAPS Chronicles! From exciting school events and creative writing to fascinating facts, science discoveries, sports updates and fun surprises, there's something for everyone. Click through and discover what's inside!",
-        "content": "<p>Explore the latest digital edition of The FAPS Chronicles! From exciting school events and creative writing to fascinating facts, science discoveries, sports updates and fun surprises, there&#039;s something for everyone. Click through and discover what&#039;s inside!</p>"
-      }
-    ],
-    "pdfUrl": "pdfs/mxngr9yk-FAPS_CHRONICLES_-_VI__1_.pdf",
-    "pdfFilename": "FAPS_CHRONICLES_-_VI__1_.pdf",
-    "image": "covers/mxngrryi-cover.jpg"
-  },
-  {
     "id": "ed-mw9fgjlz",
     "volume": "November 8, 2026",
     "title": "November Week 1",
